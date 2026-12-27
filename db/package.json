@@ -21,7 +21,7 @@
   "type": "module",
   "main": "index.js",
   "dependencies": {
-    "mongoose": "^8.6.0",
+    "mongoose": "^9.13.6",
     "mysql2": "^3.11.0",
     "redis": "^4.7.0",
     "sequelize": "^6.37.3"
@@ -29,8 +29,11 @@
   "devDependencies": {
     "eslint": "^8.57.0"
   },
+  "overrides": {
+    "uuid": "^11.1.1"
+  },
   "engines": {
-    "node": ">=20.0.0"
+    "node": ">=20.19.0"
   },
   "keywords": [
     "node.js server",
